@@ -1,0 +1,137 @@
+media:
+  - name: images
+    label: Images
+    icon: Image01
+    input: assets/uploads
+    output: /assets/uploads
+    categories: [image]
+    rename: safe
+    maxsize: 15MB
+  - name: documents
+    label: Documents
+    icon: File02
+    input: assets/documents
+    output: /assets/documents
+    categories: [document]
+    extensions: [pdf]
+    rename: safe
+    maxsize: 20MB
+
+content:
+  - name: site-settings
+    label: Site settings
+    type: file
+    path: content/site-settings.json
+    fields:
+      - name: name
+        label: Name
+        type: string
+      - name: institute
+        label: Institute
+        type: string
+      - name: descriptor
+        label: Descriptor
+        type: string
+      - name: hero_tagline
+        label: Hero tagline
+        type: string
+      - name: hero_image
+        label: Hero collage image
+        type: image
+        options:
+          media: images
+      - name: portrait_image
+        label: About portrait
+        type: image
+        options:
+          media: images
+      - name: about_kicker
+        label: About kicker
+        type: string
+      - name: about_statement
+        label: About statement
+        type: text
+      - name: about_secondary
+        label: About additional text
+        type: text
+      - name: skills
+        label: Skills and interests
+        type: string
+        list: true
+      - name: cv_file
+        label: CV PDF
+        type: file
+        options:
+          media: documents
+          extensions: [pdf]
+      - name: email
+        label: Email address
+        type: string
+      - name: linkedin
+        label: LinkedIn URL
+        type: string
+
+  - name: projects
+    label: Portfolio projects
+    type: file
+    path: content/projects.json
+    list: true
+    fields:
+      - name: id
+        label: Anchor ID (keep unchanged)
+        type: string
+        required: true
+      - name: number
+        label: Project number
+        type: string
+      - name: title
+        label: Project title
+        type: string
+      - name: category
+        label: Project category
+        type: string
+      - name: location
+        label: Location
+        type: string
+      - name: year
+        label: Year
+        type: string
+      - name: cover
+        label: Project cover image
+        type: image
+        options:
+          media: images
+      - name: short_description
+        label: Short archive description
+        type: text
+      - name: overview
+        label: Project overview
+        type: text
+      - name: brief
+        label: Project brief
+        type: text
+      - name: concept
+        label: Concept
+        type: text
+      - name: site_context
+        label: Site and context
+        type: text
+      - name: design_development
+        label: Design development
+        type: text
+      - name: technical_notes
+        label: Technical notes
+        type: text
+      - name: gallery
+        label: Project gallery
+        type: object
+        list: true
+        fields:
+          - name: image
+            label: Drawing or render
+            type: image
+            options:
+              media: images
+          - name: caption
+            label: Image caption
+            type: string

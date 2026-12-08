@@ -5,153 +5,128 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#1B2632">
   <meta name="description" content="Khushii Mathur — architecture, spatial narratives and visual explorations.">
-  <title>Khushii Mathur — Between Spaces and Ideas</title>
+  <title>Khushii Mathur — A little bit of everything, spatially.</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header class="site-header">
-    <a class="wordmark" href="#home">KHUSHII MATHUR <span>IN / BETWEEN</span></a>
-    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">MENU <span>＋</span></button>
-    <nav class="main-nav" aria-label="Main navigation">
-      <a href="#work">01&nbsp; WORK</a><a href="#about">02&nbsp; ABOUT</a><a href="#cv">03&nbsp; CV</a><a href="#contact">04&nbsp; CONTACT</a>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="top">
+    <a class="brand" href="#home" aria-label="Khushii Mathur home"><span class="brand-name">KHUSHII MATHUR</span><span class="brand-mark">IN / BETWEEN</span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span class="menu-label">MENU</span><span class="menu-icon" aria-hidden="true"><i></i><i></i></span></button>
+    <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+      <a href="#home" class="nav-link active">HOME <span>00</span></a>
+      <a href="#work" class="nav-link">WORK <span>01</span></a>
+      <a href="#about" class="nav-link">ABOUT <span>02</span></a>
+      <a href="#cv" class="nav-link">CV <span>03</span></a>
+      <a href="#contact" class="nav-link">CONTACT <span>04</span></a>
     </nav>
   </header>
 
-  <main id="home">
-    <section class="hero">
-      <div class="hero-meta">
-        <span>ARCHITECTURE</span>
-        <span>BIRLA INSTITUTE OF TECHNOLOGY, MESRA</span>
-        <span>STUDENT PORTFOLIO</span>
-      </div>
-
-      <div class="hero-intro">
-        <div class="hero-copy">
-          <p class="hello-label">HELLO, I'M</p>
-          <h1>KHUSHII<br><span>MATHUR</span><i>.</i></h1>
-          <p class="tagline">A little bit of everything, spatially.</p>
+  <main id="main">
+    <section class="hero section-anchor" id="home" aria-labelledby="hero-title">
+      <div class="hero-topline"><span>ARCHITECTURE / SPATIAL NARRATIVES / VISUAL EXPLORATION</span><span>BIT MESRA · INDIA</span></div>
+      <div class="hero-art" id="hero-art">
+        <img class="hero-collage" id="hero-collage" src="assets/hero-collage.webp" alt="Layered architectural collage with a sweeping staircase, fragmented facades and warm geometric planes">
+        <div class="hero-vignette" aria-hidden="true"></div>
+        <div class="hero-overline" id="hero-tagline">A LITTLE BIT OF EVERYTHING, SPATIALLY.</div>
+        <div class="hero-title-wrap">
+          <p class="hero-hello">HELLO, I'M</p>
+          <h1 id="hero-title">KHUSHII<br><span>MATHUR</span><b>.</b></h1>
         </div>
-
-        <figure class="portrait-frame">
-          <div class="portrait-backdrop"></div>
-          <img id="portrait-image" src="assets/khushii-portrait.jpg" alt="Portrait of Khushii Mathur">
-          <div class="portrait-placeholder" id="portrait-placeholder">
-            <span class="portrait-plus">＋</span>
-            <span>YOUR PORTRAIT<br>GOES HERE</span>
-          </div>
-          <figcaption>KHUSHII MATHUR / ARCHITECTURE</figcaption>
-        </figure>
-      </div>
-
-      <div class="collage-intro">
-        <span>THE BUILT / THE LIVED</span>
-        <span>STATIC SPACES. MOVING LIVES.</span>
-      </div>
-      <div class="collage-frame">
-        <svg class="place-collage" viewBox="0 0 1440 660" role="img" aria-labelledby="collage-title collage-desc" xmlns="http://www.w3.org/2000/svg">
-          <title id="collage-title">People moving through an architectural collage</title>
-          <desc id="collage-desc">A layered collage of architectural facades, glass, colour planes and a monumental stair. The buildings remain still while small human silhouettes move along the stair and through the space.</desc>
+        <!-- Independent SVG walkers: the collage image itself never moves. -->
+        <svg class="people-layer" viewBox="0 0 1672 941" preserveAspectRatio="none" role="img" aria-label="Black human silhouettes walking through the architectural staircase">
           <defs>
-            <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F3EBDD"/><stop offset="1" stop-color="#D9CDBA"/></linearGradient>
-            <linearGradient id="blueglass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8CB6C1"/><stop offset=".5" stop-color="#486B83"/><stop offset="1" stop-color="#2C3B4D"/></linearGradient>
-            <linearGradient id="coralwash" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E99A91"/><stop offset="1" stop-color="#C85E63"/></linearGradient>
-            <linearGradient id="warmplane" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFCA7B"/><stop offset=".55" stop-color="#F28C38"/><stop offset="1" stop-color="#A35139"/></linearGradient>
-            <linearGradient id="stairtop" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6F0E5"/><stop offset="1" stop-color="#BDB4A7"/></linearGradient>
-            <clipPath id="collageClip"><rect x="0" y="0" width="1440" height="660"/></clipPath>
-            <filter id="paperGrain" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency=".72" numOctaves="2" seed="8"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="table" tableValues="0 .10"/></feComponentTransfer><feBlend in="SourceGraphic" mode="multiply"/></filter>
+            <g id="walk-figure" class="figure-shape">
+              <circle class="head" cx="0" cy="-77" r="9.5"/>
+              <path class="torso" d="M-8 -65 Q0 -70 8 -64 L11 -39 Q9 -31 3 -30 L-5 -30 Q-12 -35 -11 -43 Z"/>
+              <path class="arm arm-back" d="M-7 -60 Q-19 -50 -17 -37 L-13 -27"/>
+              <path class="arm arm-front" d="M7 -60 Q18 -53 19 -43 L15 -33"/>
+              <path class="leg leg-back" d="M-5 -31 Q-15 -17 -17 -9 L-27 0"/>
+              <path class="leg leg-front" d="M4 -31 Q13 -18 11 -10 L22 0"/>
+              <path class="foot foot-back" d="M-28 0 L-17 0"/>
+              <path class="foot foot-front" d="M17 0 L28 0"/>
+            </g>
           </defs>
-          <g clip-path="url(#collageClip)">
-            <!-- Still architectural collage: paper, facades, glazing and overlapping planes -->
-            <rect width="1440" height="660" fill="url(#paper)"/>
-            <path d="M0 0H310L245 660H0Z" fill="#1B2632"/>
-            <path d="M190 0H430L390 445L180 340Z" fill="#C9C1B1" opacity=".76"/>
-            <path d="M238 172L494 248L482 570L228 455Z" fill="url(#blueglass)"/>
-            <g stroke="#D9E3DE" stroke-width="2" opacity=".44">
-              <path d="M260 185L250 468M305 198L296 487M350 212L342 510M395 225L387 531M440 238L431 551"/>
-              <path d="M230 254L489 328M228 316L486 390M225 378L484 452"/>
-            </g>
-            <path d="M430 0H755L690 256L520 346L390 260Z" fill="#EEE9DF"/>
-            <path d="M510 0H760L734 212L642 300L570 245Z" fill="#C9C1B1" opacity=".55"/>
-            <path d="M820 0H1130L1038 318L850 400L730 262Z" fill="url(#warmplane)"/>
-            <path d="M1120 0H1440V360L1248 430L1072 245Z" fill="url(#coralwash)"/>
-            <path d="M1110 0L1440 0V115L1200 250L1050 210Z" fill="#E9A0A1" opacity=".76"/>
-            <path d="M0 350L160 264L410 405L282 660H0Z" fill="#C85C63"/>
-            <path d="M0 480L220 352L470 520L420 660H0Z" fill="#A35139" opacity=".82"/>
-            <path d="M1040 355L1440 220V660H1160L930 512Z" fill="#E56C42"/>
-            <path d="M1200 422L1440 330V600L1280 660L1085 548Z" fill="#D84E42" opacity=".9"/>
-            <path d="M1165 0L1440 0V258L1272 320L1114 210Z" fill="none" stroke="#1B2632" stroke-width="3" opacity=".28"/>
-            <g stroke="#1B2632" stroke-width="3" opacity=".18" fill="none">
-              <path d="M1180 40L1415 150M1154 92L1390 202M1128 145L1364 255"/>
-              <path d="M1250 0L1190 280M1320 0L1260 250M1390 0L1330 220"/>
-            </g>
-            <!-- Stairwell and circulation: the architecture is deliberately static -->
-            <path d="M70 450L1040 115L1250 450L280 660Z" fill="url(#stairtop)" stroke="#EEE9DF" stroke-width="4"/>
-            <path d="M70 450L1040 115L1250 450" fill="none" stroke="#2C3B4D" stroke-width="5" opacity=".45"/>
-            <g stroke="#8E887D" stroke-width="3" opacity=".86">
-              <path d="M95 468L302 659"/><path d="M164 444L372 635"/><path d="M233 420L442 611"/><path d="M302 396L512 587"/><path d="M371 372L582 563"/><path d="M440 348L652 539"/><path d="M509 324L722 515"/><path d="M578 300L792 491"/><path d="M647 276L862 467"/><path d="M716 252L932 443"/><path d="M785 228L1002 419"/><path d="M854 204L1072 395"/><path d="M923 180L1142 371"/><path d="M992 156L1212 347"/>
-            </g>
-            <path d="M110 452L1082 116L1100 144L1280 443" fill="none" stroke="#1B2632" stroke-width="7" opacity=".62"/>
-            <path d="M165 505L1118 175" fill="none" stroke="#FFB162" stroke-width="5"/>
-            <path d="M205 560L1128 240" fill="none" stroke="#A35139" stroke-width="3" opacity=".75"/>
-            <!-- Collage fragments over the stair -->
-            <path d="M540 275L705 215L760 480L640 530Z" fill="#D85B62" opacity=".9"/>
-            <path d="M760 480L930 390L1075 480L905 570Z" fill="#FFB162" opacity=".9"/>
-            <path d="M720 0L820 0L700 290L610 315Z" fill="#2C3B4D" opacity=".7"/>
-            <path d="M920 0L1050 0L1000 155L882 205Z" fill="#F26A32" opacity=".85"/>
-            <!-- A few archival print marks for a layered editorial feel -->
-            <g fill="#1B2632" opacity=".18">
-              <rect x="690" y="35" width="4" height="145"/><rect x="701" y="35" width="2" height="145"/><rect x="710" y="35" width="3" height="145"/><rect x="719" y="35" width="2" height="145"/><rect x="728" y="35" width="4" height="145"/>
-            </g>
-            <!-- Grain stays fixed with the architectural collage -->
-            <rect width="1440" height="660" fill="#C9C1B1" opacity=".11" filter="url(#paperGrain)"/>
-
-            <!-- Moving people: all motion is limited to these silhouette groups -->
-            <g class="walker" fill="#1B2632">
-              <animateMotion dur="19s" begin="-7s" repeatCount="indefinite" rotate="auto" path="M 110 505 L 330 430 L 560 350 L 790 270 L 1030 188"/>
-              <circle cx="0" cy="-34" r="7"/><path d="M-7 -25Q0 -29 7 -25L9 -7L-8 -7Z"/><path d="M-6 -23L-17 -12L-13 -9L-2 -17M6 -22L16 -12L12 -9L2 -17" fill="none" stroke="#1B2632" stroke-width="5" stroke-linecap="round"/><path d="M-5 -7L-13 0M5 -7L12 0" fill="none" stroke="#1B2632" stroke-width="6" stroke-linecap="round"/>
-            </g>
-            <g class="walker" fill="#1B2632">
-              <animateMotion dur="23s" begin="-14s" repeatCount="indefinite" rotate="auto" path="M 300 590 L 500 520 L 710 447 L 920 375 L 1135 300"/>
-              <g transform="scale(.86)"><circle cx="0" cy="-34" r="7"/><path d="M-7 -25Q0 -29 7 -25L9 -7L-8 -7Z"/><path d="M-6 -23L-17 -12L-13 -9L-2 -17M6 -22L16 -12L12 -9L2 -17" fill="none" stroke="#1B2632" stroke-width="5" stroke-linecap="round"/><path d="M-5 -7L-13 0M5 -7L12 0" fill="none" stroke="#1B2632" stroke-width="6" stroke-linecap="round"/></g>
-            </g>
-            <g class="walker" fill="#1B2632">
-              <animateMotion dur="17s" begin="-3s" repeatCount="indefinite" rotate="auto" path="M 175 400 L 370 333 L 565 265 L 755 200"/>
-              <g transform="scale(.72)"><circle cx="0" cy="-34" r="7"/><path d="M-7 -25Q0 -29 7 -25L9 -7L-8 -7Z"/><path d="M-6 -23L-17 -12L-13 -9L-2 -17M6 -22L16 -12L12 -9L2 -17" fill="none" stroke="#1B2632" stroke-width="5" stroke-linecap="round"/><path d="M-5 -7L-13 0M5 -7L12 0" fill="none" stroke="#1B2632" stroke-width="6" stroke-linecap="round"/></g>
-            </g>
-            <g class="walker" fill="#1B2632">
-              <animateMotion dur="25s" begin="-19s" repeatCount="indefinite" rotate="auto" path="M 530 610 L 720 544 L 910 478 L 1100 412 L 1280 350"/>
-              <g transform="scale(1.05)"><circle cx="0" cy="-34" r="7"/><path d="M-7 -25Q0 -29 7 -25L9 -7L-8 -7Z"/><path d="M-6 -23L-17 -12L-13 -9L-2 -17M6 -22L16 -12L12 -9L2 -17" fill="none" stroke="#1B2632" stroke-width="5" stroke-linecap="round"/><path d="M-5 -7L-13 0M5 -7L12 0" fill="none" stroke="#1B2632" stroke-width="6" stroke-linecap="round"/></g>
-            </g>
+          <!-- Ascending figure: follows the long diagonal stair run. -->
+          <g class="walker walker-one" transform="translate(0 0) scale(1.08)">
+            <g class="figure-motion"><use href="#walk-figure"/></g>
+            <animateMotion dur="24s" repeatCount="indefinite" rotate="0" path="M 245,710 L 365,676 L 500,638 L 650,594 L 805,548 L 965,502 L 1125,458 L 1285,417"/>
+            <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.07;.88;.98;1" dur="24s" repeatCount="indefinite"/>
           </g>
+          <!-- A smaller walker moving down the steps in the opposite direction. -->
+          <g class="walker walker-two" transform="translate(0 0) scale(.77)">
+            <g class="figure-motion"><use href="#walk-figure"/></g>
+            <animateMotion dur="29s" begin="-9s" repeatCount="indefinite" rotate="0" path="M 1690,510 L 1510,550 L 1330,592 L 1150,636 L 970,680 L 790,724"/>
+            <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.08;.87;.98;1" dur="29s" begin="-9s" repeatCount="indefinite"/>
+          </g>
+          <!-- A person crossing the lower landing. -->
+          <g class="walker walker-three" transform="translate(0 0) scale(.9)">
+            <g class="figure-motion"><use href="#walk-figure"/></g>
+            <animateMotion dur="19s" begin="-5s" repeatCount="indefinite" rotate="0" path="M 710,835 L 790,830 L 870,825 L 950,820 L 1030,815"/>
+            <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.06;.89;.98;1" dur="19s" begin="-5s" repeatCount="indefinite"/>
+          </g>
+          <!-- Two quiet figures: one pauses, one walks a short landing path. -->
+          <g class="still-figure" transform="translate(1190 455) scale(.73)"><use href="#walk-figure"/></g>
+          <g class="walker walker-four" transform="translate(0 0) scale(.66)">
+            <g class="figure-motion"><use href="#walk-figure"/></g>
+            <animateMotion dur="17s" begin="-3s" repeatCount="indefinite" rotate="0" path="M 520,650 L 570,638 L 620,625 L 670,612"/>
+            <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.08;.88;.98;1" dur="17s" begin="-3s" repeatCount="indefinite"/>
+          </g>
+          <g class="still-figure" transform="translate(1460 402) scale(.53)"><use href="#walk-figure"/></g>
         </svg>
+        <div class="hero-collage-note"><span>FIG. 01</span><span>THE CITY, IN MOTION</span></div>
+      </div>
+      <div class="hero-bottomline"><span>FIFTH-YEAR ARCHITECTURE STUDENT</span><span>SCROLL TO EXPLORE <i></i></span><span>2026 / MESRA</span></div>
+    </section>
+
+    <div class="marquee" aria-label="Architecture, urban studies, research and visual communication"><div class="marquee-track"><span>ARCHITECTURE</span><b>✳</b><span>SPATIAL NARRATIVES</span><b>✳</b><span>URBAN OBSERVATIONS</span><b>✳</b><span>VISUAL EXPERIMENTS</span><b>✳</b><span>ARCHITECTURE</span><b>✳</b><span>SPATIAL NARRATIVES</span><b>✳</b><span>URBAN OBSERVATIONS</span><b>✳</b><span>VISUAL EXPERIMENTS</span><b>✳</b></div></div>
+
+    <section class="work-section section-anchor" id="work" aria-labelledby="work-title">
+      <div class="section-kicker"><span>01 / SELECTED WORK</span><span>AN OPEN ARCHIVE · 2023—2026</span></div>
+      <div class="section-intro work-intro"><h2 id="work-title">A few things<br><em>I've been working on.</em></h2><p>Architecture, research, urban spaces and the ideas in between. Select a project to move into its story.</p></div>
+      <div class="project-grid" id="project-grid" aria-live="polite"></div>
+      <div class="archive-foot"><span>FIVE PROJECTS / ONE GROWING PRACTICE</span><span>SELECT A PLATE TO EXPLORE <b>↓</b></span></div>
+    </section>
+
+    <section class="project-details" id="project-details" aria-label="Detailed project presentations">
+      <div class="details-heading"><span>02 / PROJECT NOTES</span><span>SCROLL THROUGH THE WORK</span></div>
+      <div id="project-detail-list"></div>
+    </section>
+
+    <section class="about-section section-anchor" id="about" aria-labelledby="about-title">
+      <div class="section-kicker"><span>03 / ABOUT</span><span>A NOTE ON THE PERSON BEHIND THE WORK</span></div>
+      <div class="about-layout">
+        <div class="portrait-wrap" id="portrait-wrap">
+          <div class="portrait-backdrop"></div>
+          <img id="portrait-image" class="portrait-image" src="" alt="Portrait of Khushii Mathur" hidden>
+          <div class="portrait-placeholder" id="portrait-placeholder"><span>YOUR PORTRAIT</span><i>ADD IMAGE ↗</i></div>
+          <span class="portrait-index">FIG. 06 / SELF-PORTRAIT</span>
+        </div>
+        <div class="about-copy">
+          <p class="eyebrow">HELLO, I'M KHUSHII.</p>
+          <h2 id="about-title">Interested in the spaces we create, the people who inhabit them, and <em>everything in between.</em></h2>
+          <div class="about-body"><p id="about-statement"></p><p id="about-secondary"></p></div>
+          <div class="skills-wrap"><span class="micro-label">CURRENT CURIOSITIES / TOOLS</span><div class="skills-list" id="skills-list"></div></div>
+        </div>
       </div>
     </section>
 
-    <section class="work-section section-pad" id="work">
-      <div class="section-heading"><div><p class="eyebrow">01 / SELECTED WORK</p><h2>Things I've<br>been thinking about.</h2></div><p class="section-aside">Architecture, research and visual explorations —<br>with a few things in between.</p></div>
-      <div id="project-grid" class="project-grid"></div>
-      <p class="section-footnote">MORE IDEAS, DRAWINGS &amp; IN-BETWEENS — IN PROGRESS.</p>
+    <section class="cv-section section-anchor" id="cv" aria-labelledby="cv-title">
+      <div class="cv-gradient" aria-hidden="true"></div>
+      <div class="section-kicker"><span>04 / CV</span><span>THE PRACTICAL DETAILS</span></div>
+      <div class="cv-content"><div><p class="eyebrow">A LITTLE MORE ABOUT THE PRACTICE</p><h2 id="cv-title">The details,<br><em>on paper.</em></h2></div><div class="cv-side"><p>For academic applications, studio opportunities and conversations that begin with a shared interest in space.</p><a id="cv-download" class="button-link disabled" href="#cv" aria-disabled="true">CV PDF TO BE ADDED <span>↗</span></a><span class="cv-hint" id="cv-hint">THE DOWNLOAD LINK WILL APPEAR WHEN YOUR PDF IS ADDED.</span></div></div>
     </section>
 
-    <section class="about-section section-pad" id="about">
-      <div class="section-heading"><div><p class="eyebrow">02 / A LITTLE ABOUT ME</p><h2>Curious by<br>construction.</h2></div><div class="about-copy"><p>I'm Khushii, a fifth-year architecture student at Birla Institute of Technology, Mesra. I'm interested in the ways people experience space — from the scale of a city to the detail of a room.</p><p>This portfolio brings together academic projects, research, visual experiments and the questions that keep the process moving.</p></div></div>
-      <div class="about-strip"><span>ARCHITECTURE</span><span>SPATIAL NARRATIVES</span><span>URBAN OBSERVATIONS</span><span>VISUAL EXPERIMENTS</span></div>
-    </section>
-
-    <section class="cv-section section-pad" id="cv">
-      <div><p class="eyebrow">03 / THE PRACTICAL BIT</p><h2>Some details,<br>on paper.</h2></div>
-      <div class="cv-action"><p>For academic applications, collaborations and other interesting conversations.</p><a class="text-link" href="assets/khushii-cv.pdf" download>DOWNLOAD CV <span>↗</span></a><small>CV PDF TO BE ADDED</small></div>
-    </section>
-
-    <section class="contact-section section-pad" id="contact">
-      <p class="eyebrow">04 / SAY HELLO</p><h2>Have something<br>in mind?</h2>
-      <div class="contact-bottom"><p>For conversations, collaborations or just exchanging ideas.</p><a class="contact-link" href="mailto:your-email@example.com">YOUR-EMAIL@EXAMPLE.COM ↗</a></div>
+    <section class="contact-section section-anchor" id="contact" aria-labelledby="contact-title">
+      <div class="section-kicker"><span>05 / CONTACT</span><span>OPEN TO GOOD CONVERSATIONS</span></div>
+      <div class="contact-content"><p class="eyebrow">HAVE SOMETHING IN MIND?</p><h2 id="contact-title">Let's make<br><em>room for it.</em></h2><div class="contact-bottom"><p>For conversations, collaborations, opportunities or just exchanging ideas.</p><div class="contact-links" id="contact-links"><span class="contact-placeholder">ADD YOUR EMAIL AND LINKEDIN IN SITE SETTINGS.</span></div></div></div>
     </section>
   </main>
-  <footer class="site-footer"><span>KHUSHII MATHUR © 2026</span><span>MADE BETWEEN SPACES &amp; IDEAS</span><a href="#home">BACK TO TOP ↑</a></footer>
+
+  <footer class="site-footer"><a class="footer-brand" href="#home">KHUSHII MATHUR<span>IN / BETWEEN</span></a><span>ARCHITECTURE · SPATIAL NARRATIVES · VISUAL EXPLORATION</span><a href="#top" class="back-top">BACK TO TOP ↑</a></footer>
   <script src="script.js"></script>
 </body>
 </html>
