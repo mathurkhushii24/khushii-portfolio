@@ -36,8 +36,11 @@
           <svg class="architecture-art" viewBox="0 0 760 600" role="img" aria-labelledby="art-title">
             <title id="art-title">An animated exploded axonometric composition of architectural planes and volumes</title>
             <defs>
-              <linearGradient id="roofTop" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#EEE9DF"/><stop offset="1" stop-color="#C9C1B1"/></linearGradient>
-              <linearGradient id="orangeFace" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFB162"/><stop offset="1" stop-color="#A35139"/></linearGradient>
+              <linearGradient id="roofTop" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F5F0E7"/><stop offset=".42" stop-color="#E5D8C6"/><stop offset="1" stop-color="#BEB3A2"/></linearGradient>
+              <linearGradient id="warmSide" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFCA8A"/><stop offset=".42" stop-color="#D98255"/><stop offset="1" stop-color="#A35139"/></linearGradient>
+              <linearGradient id="blueSurface" x1="0" y1="0" x2=".9" y2="1"><stop offset="0" stop-color="#40556C"/><stop offset=".55" stop-color="#2C3B4D"/><stop offset="1" stop-color="#1B2632"/></linearGradient>
+              <linearGradient id="baseSurface" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E4D9C8"/><stop offset=".58" stop-color="#C9C1B1"/><stop offset="1" stop-color="#A99E8D"/></linearGradient>
+              <linearGradient id="orangeFace" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFD096"/><stop offset=".32" stop-color="#FFB162"/><stop offset=".68" stop-color="#D77B53"/><stop offset="1" stop-color="#A35139"/></linearGradient>
               <linearGradient id="blueFace" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#46596D"/><stop offset="1" stop-color="#1B2632"/></linearGradient>
             </defs>
             <g class="construction-lines" fill="none" stroke="#C9C1B1" stroke-width="1" opacity=".34">
@@ -49,13 +52,13 @@
             <g class="art-layer art-roof">
               <polygon points="174,174 355,70 578,198 389,307" fill="url(#roofTop)" stroke="#EEE9DF" stroke-width="2"/>
               <polygon points="174,174 389,307 389,332 174,198" fill="#C9C1B1" stroke="#EEE9DF" stroke-width="1.5"/>
-              <polygon points="389,307 578,198 578,223 389,332" fill="#A35139" stroke="#FFB162" stroke-width="1.5"/>
+              <polygon points="389,307 578,198 578,223 389,332" fill="url(#warmSide)" stroke="#FFB162" stroke-width="1.5"/>
               <path d="M221 174 L400 280 L535 202" fill="none" stroke="#A35139" stroke-width="2" opacity=".65"/>
             </g>
             <g class="art-layer art-middle">
-              <polygon points="176,298 354,194 575,320 386,429" fill="#2C3B4D" stroke="#EEE9DF" stroke-width="2"/>
+              <polygon points="176,298 354,194 575,320 386,429" fill="url(#blueSurface)" stroke="#EEE9DF" stroke-width="2"/>
               <polygon points="176,298 386,429 386,451 176,320" fill="#1B2632" stroke="#C9C1B1" stroke-width="1.5"/>
-              <polygon points="386,429 575,320 575,343 386,451" fill="#A35139" stroke="#FFB162" stroke-width="1.5"/>
+              <polygon points="386,429 575,320 575,343 386,451" fill="url(#warmSide)" stroke="#FFB162" stroke-width="1.5"/>
               <path d="M230 300 L386 393 L524 312" fill="none" stroke="#C9C1B1" stroke-width="1.2" opacity=".7"/>
             </g>
             <g class="art-layer art-core">
@@ -69,9 +72,9 @@
               <path d="M280 268 L280 366 M495 225 L495 321" stroke="#C9C1B1" stroke-width="2"/>
             </g>
             <g class="art-layer art-base">
-              <polygon points="205,432 384,329 559,429 374,536" fill="#C9C1B1" stroke="#EEE9DF" stroke-width="2"/>
+              <polygon points="205,432 384,329 559,429 374,536" fill="url(#baseSurface)" stroke="#EEE9DF" stroke-width="2"/>
               <polygon points="205,432 374,536 374,558 205,454" fill="#8E887D" stroke="#EEE9DF" stroke-width="1.5"/>
-              <polygon points="374,536 559,429 559,451 374,558" fill="#A35139" stroke="#FFB162" stroke-width="1.5"/>
+              <polygon points="374,536 559,429 559,451 374,558" fill="url(#warmSide)" stroke="#FFB162" stroke-width="1.5"/>
               <path d="M257 433 L376 503 L510 426" fill="none" stroke="#1B2632" stroke-width="1.4" opacity=".65"/>
             </g>
             <g class="accent-details" fill="none" stroke="#FFB162" stroke-width="2">
