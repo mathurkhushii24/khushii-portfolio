@@ -1,5 +1,1 @@
-UPLOAD GUIDE
-
-Upload the contents of this folder (not the ZIP file) into the ROOT of your GitHub repository. Keep the assets and content folders in place. Commit to main. Then check GitHub Settings > Pages > Deploy from a branch > main > /(root).
-
-For visual content editing, connect the repository at https://app.pagescms.org. The .pages.yml file configures Site settings and Portfolio projects.
+Upload all files and folders inside this directory to the root of your GitHub repository. See README_FIRST.md for the full instructions.

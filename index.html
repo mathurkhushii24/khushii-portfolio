@@ -12,121 +12,111 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header" id="top">
-    <a class="brand" href="#home" aria-label="Khushii Mathur home"><span class="brand-name">KHUSHII MATHUR</span><span class="brand-mark">IN / BETWEEN</span></a>
-    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span class="menu-label">MENU</span><span class="menu-icon" aria-hidden="true"><i></i><i></i></span></button>
-    <nav class="site-nav" id="site-nav" aria-label="Main navigation">
-      <a href="#home" class="nav-link active">HOME <span>00</span></a>
-      <a href="#work" class="nav-link">WORK <span>01</span></a>
-      <a href="#about" class="nav-link">ABOUT <span>02</span></a>
-      <a href="#cv" class="nav-link">CV <span>03</span></a>
-      <a href="#contact" class="nav-link">CONTACT <span>04</span></a>
+  <a class="skip-link" href="#home">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Khushii Mathur — home">
+      <span class="brand-symbol">K<span>M</span></span>
+      <span class="brand-name">KHUSHII MATHUR</span>
+    </a>
+    <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+      <a href="#home" class="nav-link is-active">HOME</a>
+      <a href="#work" class="nav-link">WORK</a>
+      <a href="#about" class="nav-link">ABOUT</a>
+      <a href="#cv" class="nav-link">CV</a>
+      <a href="#contact" class="nav-link">CONTACT</a>
     </nav>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Open navigation"><span></span><span></span></button>
   </header>
 
-  <main id="main">
-    <section class="hero section-anchor" id="home" aria-labelledby="hero-title">
-      <div class="hero-topline"><span>ARCHITECTURE / SPATIAL NARRATIVES / VISUAL EXPLORATION</span><span>BIT MESRA · INDIA</span></div>
-      <div class="hero-art" id="hero-art">
-        <img class="hero-collage" id="hero-collage" src="assets/hero-collage.webp" alt="Layered architectural collage with a sweeping staircase, fragmented facades and warm geometric planes">
-        <div class="hero-vignette" aria-hidden="true"></div>
-        <div class="hero-overline" id="hero-tagline">A LITTLE BIT OF EVERYTHING, SPATIALLY.</div>
-        <div class="hero-title-wrap">
-          <p class="hero-hello">HELLO, I'M</p>
-          <h1 id="hero-title">KHUSHII<br><span>MATHUR</span><b>.</b></h1>
-        </div>
-        <!-- Independent SVG walkers: the collage image itself never moves. -->
-        <svg class="people-layer" viewBox="0 0 1672 941" preserveAspectRatio="none" role="img" aria-label="Black human silhouettes walking through the architectural staircase">
-          <defs>
-            <g id="walk-figure" class="figure-shape">
-              <circle class="head" cx="0" cy="-77" r="9.5"/>
-              <path class="torso" d="M-8 -65 Q0 -70 8 -64 L11 -39 Q9 -31 3 -30 L-5 -30 Q-12 -35 -11 -43 Z"/>
-              <path class="arm arm-back" d="M-7 -60 Q-19 -50 -17 -37 L-13 -27"/>
-              <path class="arm arm-front" d="M7 -60 Q18 -53 19 -43 L15 -33"/>
-              <path class="leg leg-back" d="M-5 -31 Q-15 -17 -17 -9 L-27 0"/>
-              <path class="leg leg-front" d="M4 -31 Q13 -18 11 -10 L22 0"/>
-              <path class="foot foot-back" d="M-28 0 L-17 0"/>
-              <path class="foot foot-front" d="M17 0 L28 0"/>
-            </g>
-          </defs>
-          <!-- Ascending figure: follows the long diagonal stair run. -->
-          <g class="walker walker-one" transform="translate(0 0) scale(1.08)">
-            <g class="figure-motion"><use href="#walk-figure"/></g>
-            <animateMotion dur="24s" repeatCount="indefinite" rotate="0" path="M 245,710 L 365,676 L 500,638 L 650,594 L 805,548 L 965,502 L 1125,458 L 1285,417"/>
-            <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.07;.88;.98;1" dur="24s" repeatCount="indefinite"/>
-          </g>
-          <!-- A smaller walker moving down the steps in the opposite direction. -->
-          <g class="walker walker-two" transform="translate(0 0) scale(.77)">
-            <g class="figure-motion"><use href="#walk-figure"/></g>
-            <animateMotion dur="29s" begin="-9s" repeatCount="indefinite" rotate="0" path="M 1690,510 L 1510,550 L 1330,592 L 1150,636 L 970,680 L 790,724"/>
-            <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.08;.87;.98;1" dur="29s" begin="-9s" repeatCount="indefinite"/>
-          </g>
-          <!-- A person crossing the lower landing. -->
-          <g class="walker walker-three" transform="translate(0 0) scale(.9)">
-            <g class="figure-motion"><use href="#walk-figure"/></g>
-            <animateMotion dur="19s" begin="-5s" repeatCount="indefinite" rotate="0" path="M 710,835 L 790,830 L 870,825 L 950,820 L 1030,815"/>
-            <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.06;.89;.98;1" dur="19s" begin="-5s" repeatCount="indefinite"/>
-          </g>
-          <!-- Two quiet figures: one pauses, one walks a short landing path. -->
-          <g class="still-figure" transform="translate(1190 455) scale(.73)"><use href="#walk-figure"/></g>
-          <g class="walker walker-four" transform="translate(0 0) scale(.66)">
-            <g class="figure-motion"><use href="#walk-figure"/></g>
-            <animateMotion dur="17s" begin="-3s" repeatCount="indefinite" rotate="0" path="M 520,650 L 570,638 L 620,625 L 670,612"/>
-            <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.08;.88;.98;1" dur="17s" begin="-3s" repeatCount="indefinite"/>
-          </g>
-          <g class="still-figure" transform="translate(1460 402) scale(.53)"><use href="#walk-figure"/></g>
-        </svg>
-        <div class="hero-collage-note"><span>FIG. 01</span><span>THE CITY, IN MOTION</span></div>
+  <main>
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-info-row">
+        <span>ARCHITECTURE</span>
+        <span>BIRLA INSTITUTE OF TECHNOLOGY, MESRA</span>
+        <span>STUDENT PORTFOLIO&nbsp; / &nbsp;2026</span>
       </div>
-      <div class="hero-bottomline"><span>FIFTH-YEAR ARCHITECTURE STUDENT</span><span>SCROLL TO EXPLORE <i></i></span><span>2026 / MESRA</span></div>
+      <div class="hero-visual" id="hero-visual">
+        <img class="hero-collage" id="hero-collage" src="assets/hero-collage.png" alt="Mixed-media architectural collage with a diagonal staircase, layered façades and geometric colour planes">
+        <div class="hero-shade" aria-hidden="true"></div>
+        <div class="hero-copy">
+          <p class="hero-kicker">HELLO, I'M</p>
+          <h1 id="hero-title">KHUSHII<br>MATHUR<span>.</span></h1>
+          <p class="hero-tagline" id="hero-tagline">A little bit of everything, spatially.</p>
+          <div class="hero-caption"><i></i><span>ARCHITECTURE · PEOPLE · EVERYDAY LIFE</span></div>
+        </div>
+        <div class="walker-layer" aria-hidden="true">
+          <img class="walker walker-a" src="assets/walk-man.gif" alt="">
+          <img class="walker walker-b" src="assets/walk-woman.gif" alt="">
+          <img class="walker walker-c" src="assets/walk-man.gif" alt="">
+          <img class="walker walker-d" src="assets/walk-woman.gif" alt="">
+          <img class="walker walker-e" src="assets/walk-man.gif" alt="">
+        </div>
+        <div class="hero-corner-note"><span>FIG. 01</span><span>THE CITY, IN MOTION</span></div>
+      </div>
+      <div class="hero-bottom-row"><span>FIFTH-YEAR ARCHITECTURE STUDENT</span><a href="#work">SCROLL TO EXPLORE <b>↓</b></a><span>MESRA · INDIA</span></div>
     </section>
 
-    <div class="marquee" aria-label="Architecture, urban studies, research and visual communication"><div class="marquee-track"><span>ARCHITECTURE</span><b>✳</b><span>SPATIAL NARRATIVES</span><b>✳</b><span>URBAN OBSERVATIONS</span><b>✳</b><span>VISUAL EXPERIMENTS</span><b>✳</b><span>ARCHITECTURE</span><b>✳</b><span>SPATIAL NARRATIVES</span><b>✳</b><span>URBAN OBSERVATIONS</span><b>✳</b><span>VISUAL EXPERIMENTS</span><b>✳</b></div></div>
-
-    <section class="work-section section-anchor" id="work" aria-labelledby="work-title">
-      <div class="section-kicker"><span>01 / SELECTED WORK</span><span>AN OPEN ARCHIVE · 2023—2026</span></div>
-      <div class="section-intro work-intro"><h2 id="work-title">A few things<br><em>I've been working on.</em></h2><p>Architecture, research, urban spaces and the ideas in between. Select a project to move into its story.</p></div>
+    <section class="work-section" id="work" aria-labelledby="work-heading">
+      <div class="section-topline"><span>01 / SELECTED WORK</span><span>AN OPEN ARCHIVE · 2023—2026</span></div>
+      <div class="work-heading-row">
+        <h2 id="work-heading">A FEW THINGS<br><span>I've been working on.</span></h2>
+        <p>Architecture, research, urban spaces and the ideas in between. Choose a project to explore its story.</p>
+      </div>
       <div class="project-grid" id="project-grid" aria-live="polite"></div>
-      <div class="archive-foot"><span>FIVE PROJECTS / ONE GROWING PRACTICE</span><span>SELECT A PLATE TO EXPLORE <b>↓</b></span></div>
+      <div class="work-bottomline"><span>FIVE PROJECTS / ONE GROWING PRACTICE</span><span>SELECT A PROJECT <b>↗</b></span></div>
     </section>
 
-    <section class="project-details" id="project-details" aria-label="Detailed project presentations">
-      <div class="details-heading"><span>02 / PROJECT NOTES</span><span>SCROLL THROUGH THE WORK</span></div>
+    <section class="project-notes" id="project-notes" aria-label="Project presentations">
+      <div class="section-topline light"><span>02 / PROJECT PRESENTATIONS</span><span>DRAWINGS · IMAGES · PROCESS</span></div>
       <div id="project-detail-list"></div>
     </section>
 
-    <section class="about-section section-anchor" id="about" aria-labelledby="about-title">
-      <div class="section-kicker"><span>03 / ABOUT</span><span>A NOTE ON THE PERSON BEHIND THE WORK</span></div>
+    <section class="about-section" id="about" aria-labelledby="about-title">
+      <div class="section-topline dark"><span>03 / ABOUT</span><span>A NOTE ON THE PERSON BEHIND THE WORK</span></div>
       <div class="about-layout">
-        <div class="portrait-wrap" id="portrait-wrap">
-          <div class="portrait-backdrop"></div>
-          <img id="portrait-image" class="portrait-image" src="" alt="Portrait of Khushii Mathur" hidden>
-          <div class="portrait-placeholder" id="portrait-placeholder"><span>YOUR PORTRAIT</span><i>ADD IMAGE ↗</i></div>
-          <span class="portrait-index">FIG. 06 / SELF-PORTRAIT</span>
+        <div class="portrait-column">
+          <div class="portrait-card" id="portrait-card">
+            <div class="portrait-glow"></div>
+            <img id="portrait-image" src="" alt="Portrait of Khushii Mathur" hidden>
+            <div class="portrait-placeholder" id="portrait-placeholder">
+              <span class="portrait-mark">KM</span>
+              <span class="portrait-placeholder-label">YOUR PORTRAIT</span>
+              <span class="portrait-placeholder-action">UPLOAD THROUGH CONTENT EDITOR ↗</span>
+            </div>
+          </div>
+          <div class="portrait-caption"><span>FIG. 02 / SELF-PORTRAIT</span><span>KHUSHII MATHUR</span></div>
         </div>
         <div class="about-copy">
           <p class="eyebrow">HELLO, I'M KHUSHII.</p>
-          <h2 id="about-title">Interested in the spaces we create, the people who inhabit them, and <em>everything in between.</em></h2>
-          <div class="about-body"><p id="about-statement"></p><p id="about-secondary"></p></div>
-          <div class="skills-wrap"><span class="micro-label">CURRENT CURIOSITIES / TOOLS</span><div class="skills-list" id="skills-list"></div></div>
+          <h2 id="about-title">Interested in the spaces we create, the people who inhabit them, and <span>everything in between.</span></h2>
+          <div class="about-text">
+            <p id="about-statement">I am a fifth-year architecture student at Birla Institute of Technology, Mesra. I am interested in the spaces we create, the people who inhabit them, and the small encounters that give places their character.</p>
+            <p id="about-secondary">My work moves between architectural design, urban studies, research and visual communication. I enjoy exploring how a space is understood not only through its form, but also through movement, material, light and everyday use.</p>
+          </div>
+          <div class="skills-block"><span class="micro-label">CURRENT CURIOSITIES / TOOLS</span><div class="skills-list" id="skills-list"></div></div>
         </div>
       </div>
     </section>
 
-    <section class="cv-section section-anchor" id="cv" aria-labelledby="cv-title">
-      <div class="cv-gradient" aria-hidden="true"></div>
-      <div class="section-kicker"><span>04 / CV</span><span>THE PRACTICAL DETAILS</span></div>
-      <div class="cv-content"><div><p class="eyebrow">A LITTLE MORE ABOUT THE PRACTICE</p><h2 id="cv-title">The details,<br><em>on paper.</em></h2></div><div class="cv-side"><p>For academic applications, studio opportunities and conversations that begin with a shared interest in space.</p><a id="cv-download" class="button-link disabled" href="#cv" aria-disabled="true">CV PDF TO BE ADDED <span>↗</span></a><span class="cv-hint" id="cv-hint">THE DOWNLOAD LINK WILL APPEAR WHEN YOUR PDF IS ADDED.</span></div></div>
+    <section class="cv-section" id="cv" aria-labelledby="cv-heading">
+      <div class="cv-orb orb-one"></div><div class="cv-orb orb-two"></div>
+      <div class="section-topline light"><span>04 / CV</span><span>THE PRACTICAL DETAILS</span></div>
+      <div class="cv-content">
+        <div><p class="eyebrow">A LITTLE MORE ABOUT THE PRACTICE</p><h2 id="cv-heading">THE DETAILS,<br><span>ON PAPER.</span></h2></div>
+        <div class="cv-side"><p>For academic applications, studio opportunities and conversations that begin with a shared interest in space.</p><a id="cv-download" class="cv-button is-disabled" href="#cv" aria-disabled="true">CV PDF TO BE ADDED <span>↗</span></a><small id="cv-hint">YOUR DOWNLOADABLE CV WILL APPEAR HERE.</small></div>
+      </div>
     </section>
 
-    <section class="contact-section section-anchor" id="contact" aria-labelledby="contact-title">
-      <div class="section-kicker"><span>05 / CONTACT</span><span>OPEN TO GOOD CONVERSATIONS</span></div>
-      <div class="contact-content"><p class="eyebrow">HAVE SOMETHING IN MIND?</p><h2 id="contact-title">Let's make<br><em>room for it.</em></h2><div class="contact-bottom"><p>For conversations, collaborations, opportunities or just exchanging ideas.</p><div class="contact-links" id="contact-links"><span class="contact-placeholder">ADD YOUR EMAIL AND LINKEDIN IN SITE SETTINGS.</span></div></div></div>
+    <section class="contact-section" id="contact" aria-labelledby="contact-heading">
+      <div class="section-topline"><span>05 / CONTACT</span><span>OPEN TO GOOD CONVERSATIONS</span></div>
+      <div class="contact-content">
+        <p class="eyebrow">HAVE SOMETHING IN MIND?</p>
+        <h2 id="contact-heading">LET'S MAKE<br><span>ROOM FOR IT.</span></h2>
+        <div class="contact-bottom"><p>For conversations, collaborations, opportunities or just exchanging ideas.</p><div class="contact-links" id="contact-links"><span class="contact-placeholder">EMAIL AND LINKEDIN CAN BE ADDED IN THE CONTENT EDITOR.</span></div></div>
+      </div>
     </section>
   </main>
-
-  <footer class="site-footer"><a class="footer-brand" href="#home">KHUSHII MATHUR<span>IN / BETWEEN</span></a><span>ARCHITECTURE · SPATIAL NARRATIVES · VISUAL EXPLORATION</span><a href="#top" class="back-top">BACK TO TOP ↑</a></footer>
+  <footer class="site-footer"><a href="#home" class="footer-brand">KHUSHII MATHUR <span>↑ BACK TO TOP</span></a><span>ARCHITECTURE / SPATIAL NARRATIVES / VISUAL EXPLORATION</span><span>© 2026</span></footer>
   <script src="script.js"></script>
 </body>
 </html>
